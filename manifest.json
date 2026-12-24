@@ -2,5 +2,6 @@
   "schema": 1,
   "contentVersion": 1,
   "latestBuild": 1,
-  "apkUrl": ""
+  "apkUrl": "",
+  "min_app_version": 1
 }
