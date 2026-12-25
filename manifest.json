@@ -4,5 +4,6 @@
   "latestBuild": 1,
   "apkUrl": "",
   "min_app_version": 1,
-  "counselor_phone": ""
+  "counselor_phone": "",
+  "blocked_words": []
 }
