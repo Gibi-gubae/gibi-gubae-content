@@ -3,5 +3,6 @@
   "contentVersion": 1,
   "latestBuild": 1,
   "apkUrl": "",
-  "min_app_version": 1
+  "min_app_version": 1,
+  "counselor_phone": ""
 }
